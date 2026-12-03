@@ -9,16 +9,16 @@ The 10,000 company domains with the highest web authority in SpecStream's index,
 | Companies (domains) | 10,000 |
 | Distinct technologies | 219 |
 | Median technologies per company | 2 |
-| Read from a trust center or subprocessor list | 413 companies |
-| Countries | 104 (52.5% of rows carry one) |
+| Read from a trust center or subprocessor list | 414 companies |
+| Countries | 104 (52.6% of rows carry one) |
 | Seen | 2023-10-02 to 2026-12-01 |
 ## What the data shows
-* The most detected technologies: Cloudflare 50.7%; NGINX 41.8%; Apache HTTP Server 35.2%; Amazon S3 19.0%; Microsoft IIS 13.8%; Ubuntu 13.1%.
-* 50.7% of these companies sit behind Cloudflare, 2.9% behind Akamai, 6.7% deploy on Vercel and 3.3% on Netlify.
-* 23.0% run an Amazon service (S3, CloudFront or AWS), 4.0% Google Cloud and 0.8% Microsoft Azure.
-* Companies per category: Cloud & Hosting 9,571; Developer & Data Infrastructure 1,711; Security & Compliance 1,008; CRM & Marketing 545; Ecommerce & CMS 422; Analytics & Observability 242.
+* The most detected technologies: Cloudflare 50.6%; NGINX 41.8%; Apache HTTP Server 35.2%; Amazon S3 19.1%; Microsoft IIS 13.9%; Ubuntu 13.2%.
+* 50.6% of these companies sit behind Cloudflare, 2.9% behind Akamai, 6.8% deploy on Vercel and 3.4% on Netlify.
+* 23.1% run an Amazon service (S3, CloudFront or AWS), 4.0% Google Cloud and 0.8% Microsoft Azure.
+* Companies per category: Cloud & Hosting 9,572; Developer & Data Infrastructure 1,712; Security & Compliance 1,008; CRM & Marketing 545; Ecommerce & CMS 420; Analytics & Observability 242.
 * 188 companies show an AI and foundation model vendor (50 name OpenAI, 65 Anthropic), and 339 run Salesforce.
-* Leading countries: US 1,461; DE 465; GB 322; JP 318; FR 266.
+* Leading countries: US 1,466; DE 469; GB 320; JP 318; FR 267.
 ## Columns
 | Column | What it holds |
 |---|---|
@@ -35,6 +35,6 @@ The 10,000 company domains with the highest web authority in SpecStream's index,
 * Monthly Pro Pass: $49 a month for 5,000 rows a month across every ready list, plus $49 of API credit: https://specstream.ai/data/companies-using
 * The same rows by API: `GET https://api.specstream.ai/v1/data/lists/rows`. New accounts get $2 of credit, no card: https://specstream.ai/signup
 ## Sources and license
-Read by SpecStream from company websites, HTTP and DNS signals and published subprocessor lists. Contact emails and personal data are left out; every row is a company domain. This dataset is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
+Read by SpecStream from company websites, HTTP and DNS signals and published subprocessor lists. Contact emails, personal data and the personal websites of individuals are left out; every row is a company or brand domain. This dataset is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
 
 Also on Hugging Face: https://huggingface.co/datasets/SpecStreamAI/global-saas-tech-stacks-2026 and Kaggle: https://www.kaggle.com/datasets/specstream/global-saas-tech-stacks-2026
